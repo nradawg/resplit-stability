@@ -1,0 +1,22 @@
+{
+  "name": "resplit-stability",
+  "version": "0.1.0",
+  "description": "Assigns records to train and eval buckets so the split stays stable as the corpus grows: no silent migration of scored holdout rows into training data.",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": { "build": "tsc", "prepack": "npm run build", "test": "vitest run" },
+  "keywords": ["train-test-split", "holdout", "evaluation", "dataset", "determinism", "stratified"],
+  "author": "Nick Raddon",
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/nradawg/resplit-stability.git" },
+  "engines": { "node": ">=18" },
+  "devDependencies": { "@types/node": "^26.1.2", "typescript": "^5.5.0", "vitest": "^2.0.0" }
+}
